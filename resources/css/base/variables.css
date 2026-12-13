@@ -1,0 +1,16 @@
+/* FAILI HII: Inaweka rangi, fonti na mipangilio ya msingi ya ukurasa. */
+/* ===== RANGI NA MISINGI (zinabadilishwa hapa tu) ===== */
+:root {
+  --bg: #0a0a0a;
+  --bg-soft: #141414;
+  --line: #2a2a2a;
+  --text: #f4f4f2;
+  --muted: #9a9a96;
+  --mint: #00ffb3;
+  --font-head: "Bodoni Moda", Georgia, serif;
+  --font-body: "Figtree", system-ui, sans-serif;
+  color-scheme: dark;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

@@ -1,0 +1,11 @@
+@import './base/variables.css';
+@import './base/reset.css';
+@import './partials/header.css';
+@import './partials/footer.css';
+@import './partials/whatsapp-button.css';
+@import './components/button.css';
+@import './sections/home.css';
+@import './sections/about.css';
+@import './sections/projects.css';
+@import './sections/contact.css';
+@import './sections/support.css';

@@ -1,0 +1,15 @@
+/* FAILI HII: Inaweka resets za HTML na kontena la maudhui. */
+*, *::before, *::after { box-sizing: inherit; }
+html { scroll-behavior: smooth;
+     scroll-padding-top: 5rem; }
+body { margin: 0;
+    background: var(--bg);
+     color: var(--text);
+     font-family: var(--font-body);
+     line-height: 1.6; }
+a { color: inherit;
+    text-decoration: none; }
+
+/* KONTENA: inaweka maudhui katikati */
+.wrap { width: min(1160px, 100% - 3rem);
+     margin-inline: auto; }

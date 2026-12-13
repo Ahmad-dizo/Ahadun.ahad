@@ -1,0 +1,7 @@
+/* Kadi za mawasiliano. */
+.contact-panel { display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: center; padding: clamp(1.5rem, 5vw, 4rem); border: 1px solid var(--line); border-radius: 1.25rem; background: radial-gradient(ellipse at 100% 0%, #00ffb318, transparent 48%), var(--bg-soft); }
+.contact-panel .sec-title { max-width: 14ch; }
+.contact-panel .sec-text { margin-bottom: 0; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.social-action { display: inline-flex; align-items: center; gap: .55rem; }
+@media (max-width: 700px) { .contact-panel { grid-template-columns: 1fr; } }

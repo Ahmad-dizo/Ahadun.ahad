@@ -1,0 +1,24 @@
+/* FAILI HII: Hifadhiwa mitindo ya vitufe vinavyotumika kwenye ukurasa wa mwanzo. */
+
+/* Kitufe kikuu cha mwito wa kuchukua hatua. */
+.btn-main {
+  background: var(--mint);
+  color: #04130d; font-weight: 600;
+   padding: .9rem 1.7rem;
+    border-radius: 99px;
+  transition: transform .25s, box-shadow .25s;
+  &:hover { transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0,255,179,.28); }
+  &:focus-visible { outline: 2px solid var(--text);
+     outline-offset: 3px; }
+}
+
+/* Kitufe cha pili chenye mpaka mwembamba. */
+.btn-line {
+  border: 1px solid var(--line);
+  padding: .9rem 1.7rem;
+   border-radius: 99px;
+   transition: border-color .25s;
+  &:hover { border-color: var(--mint); }
+  &:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
+}

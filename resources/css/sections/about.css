@@ -1,0 +1,20 @@
+/* Ukurasa wa studio na maeneo yake ya kazi. */
+.page-hero { padding: clamp(5rem, 11vw, 9rem) 0 clamp(4rem, 8vw, 7rem); border-bottom: 1px solid var(--line); overflow: hidden; }
+.page-hero-grid { max-width: 1160px; }
+.eyebrow { margin: 0 0 1rem; color: var(--mint); font-size: .76rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+.page-title { max-width: 13ch; margin: 0; font: 700 clamp(3rem, 9vw, 7.8rem)/.98 var(--font-head); letter-spacing: -.045em; text-wrap: balance; }
+.page-lead { max-width: 44rem; margin: 1.5rem 0 2rem; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.3rem); }
+.page-section { padding: clamp(4rem, 9vw, 7rem) 0; }
+.page-section-heading { display: flex; justify-content: space-between; align-items: end; gap: 2rem; margin-bottom: 2.5rem; }
+.page-section-heading .sec-text { margin: 0; }
+.focus-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(2rem, 8vw, 8rem); }
+.focus-list { border-top: 1px solid var(--line); }
+.focus-item { display: grid; grid-template-columns: 3rem 1fr; gap: 0 1rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+.focus-item > span { grid-row: span 2; color: var(--mint); font-size: .8rem; }
+.focus-item h3 { margin: 0; font: 600 1.4rem/1.2 var(--font-head); }
+.focus-item p { max-width: 40rem; margin: .6rem 0 0; color: var(--muted); }
+.home-empty { padding: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; border: 1px solid var(--line); border-radius: 1rem; background: linear-gradient(130deg, #ffffff08, transparent 65%); }
+.empty-state { padding: 1.5rem; display: flex; align-items: center; gap: 1rem; border: 1px solid var(--line); border-radius: 1rem; background: linear-gradient(130deg, #ffffff08, transparent 65%); }
+.home-empty p, .empty-state p { margin: 0; color: var(--muted); }
+.empty-state > span { color: var(--mint); font-size: 1.4rem; }
+@media (max-width: 700px) { .focus-grid { grid-template-columns: 1fr; gap: 1.5rem; } .page-section-heading { display: block; } .home-empty { align-items: flex-start; flex-direction: column; } }

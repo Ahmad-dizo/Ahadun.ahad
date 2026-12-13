@@ -1,0 +1,27 @@
+/* FAILI HII: Inafafanua typography ya kurasa na sehemu za msingi. */
+.site-main {
+    min-height: 65vh;
+}
+
+.page-placeholder {
+    min-height: 62vh;
+    display: grid;
+    place-content: center;
+    padding: var(--spacing-page);
+    text-align: center;
+}
+
+.page-placeholder-title {
+    margin: 0;
+    color: var(--color-text);
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 8vw, 6rem);
+    line-height: 1;
+}
+
+.page-placeholder-text {
+    margin: 1rem 0 0;
+    color: var(--color-primary);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}

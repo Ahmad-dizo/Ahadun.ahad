@@ -1,0 +1,9 @@
+/* FAILI HII: Inapamba footer, viungo vyake na nembo. */
+/* ===== MWISHO WA TOVUTI ===== */
+.site-footer { border-top: 1px solid var(--line); padding: 3rem 0 4rem; color: var(--muted); }
+.site-footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
+.site-footer-link { margin-right: 0; transition: color .2s; &:hover { color: var(--mint); } }
+.site-footer-links { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin-top: 1rem; }
+.social-link { display: inline-flex; align-items: center; gap: .5rem; color: var(--muted); font-size: .9rem; transition: color .2s; }
+.social-link:hover { color: var(--mint); }
+.social-icon { width: 1.2rem; height: 1.2rem; flex: none; }

@@ -1,0 +1,14 @@
+/* Kadi za miradi na makala. */
+.project-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.project-card { min-height: 19rem; padding: clamp(1.4rem, 3vw, 2.25rem); display: flex; flex-direction: column; align-items: flex-start; border: 1px solid var(--line); border-radius: 1rem; background: radial-gradient(ellipse at 90% 0%, #00ffb31a, transparent 45%), var(--bg-soft); transition: border-color .25s, transform .25s; }
+.project-card:hover { border-color: #00ffb366; transform: translateY(-4px); }
+.project-card-tag { color: var(--mint); font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; }
+.project-card h3 { margin: 1.5rem 0 .5rem; font: 600 clamp(1.6rem, 3vw, 2.25rem)/1.15 var(--font-head); }
+.project-card p { margin: 0; color: var(--muted); }
+.project-card-link { display: flex; gap: .5rem; margin-top: auto; padding-top: 1.5rem; font-size: .9rem; }
+.article-card { display: grid; grid-template-columns: 9rem 1fr auto; align-items: center; gap: 1.5rem; padding: 1.5rem 0; border-top: 1px solid var(--line); }
+.article-card:last-of-type { border-bottom: 1px solid var(--line); }
+.article-card > span { color: var(--muted); font-size: .9rem; }
+.article-card h3 { margin: 0; font: 600 1.5rem/1.2 var(--font-head); }
+.article-card:hover h3 { color: var(--mint); }
+@media (max-width: 650px) { .project-list { grid-template-columns: 1fr; } .project-card { min-height: 16rem; } .article-card { grid-template-columns: 1fr auto; gap: .5rem; } .article-card > span:first-child { grid-column: 1 / -1; } }

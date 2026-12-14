@@ -1,0 +1,9 @@
+---
+deployment:
+  tasks:
+    - /usr/local/bin/ea-php84 /home/ahadunahad/bin/composer install --working-dir=/home/ahadunahad/repositories/Ahadun.ahad --no-dev --optimize-autoloader --no-interaction
+    - /bin/cp -R /home/ahadunahad/repositories/Ahadun.ahad/public/. /home/ahadunahad/public_html/
+    - /usr/bin/sed -i "s|__DIR__.'/../vendor/autoload.php'|__DIR__.'/../repositories/Ahadun.ahad/vendor/autoload.php'|" /home/ahadunahad/public_html/index.php
+    - /usr/bin/sed -i "s|__DIR__.'/../bootstrap/app.php'|__DIR__.'/../repositories/Ahadun.ahad/bootstrap/app.php'|" /home/ahadunahad/public_html/index.php
+    - /usr/local/bin/ea-php84 /home/ahadunahad/repositories/Ahadun.ahad/artisan config:cache
+    - /usr/local/bin/ea-php84 /home/ahadunahad/repositories/Ahadun.ahad/artisan view:cache

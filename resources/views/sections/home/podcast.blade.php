@@ -4,19 +4,22 @@
         <div>
             <h2 class="sec-title">{{ __('home.pod_title') }}</h2>
             <p class="sec-text">{{ __('home.pod_text') }}</p>
-            @if (count($episodes) > 0)
-                <a class="btn-main" href="{{ route('home') }}#podcast">{{ __('home.pod_btn') }}</a>
+            @if ($episodes->isNotEmpty())
+                <a class="btn-main" href="{{ route('projects.show', 'ladha-ya-imaan') }}">{{ __('home.pod_btn') }}</a>
             @endif
         </div>
         <div>
             @forelse ($episodes as $episode)
-                <a class="ep" href="#" aria-label="{{ __('home.'.$episode['nameKey']) }}">
+                <article class="ep">
                     <span class="ep-play" aria-hidden="true">▶</span>
                     <div>
-                        <p class="ep-name">{{ __('home.'.$episode['nameKey']) }}</p>
-                        <p class="ep-meta">{{ __('home.'.$episode['metaKey']) }}</p>
+                        <p class="ep-name">{{ $episode['title'] }}</p>
+                        @if ($episode['description'])
+                            <p class="ep-meta">{{ $episode['description'] }}</p>
+                        @endif
+                        <audio class="home-episode-audio" controls preload="none" src="{{ $episode['audio_url'] }}">{{ __('projects.audio_unsupported') }}</audio>
                     </div>
-                </a>
+                </article>
             @empty
                 <div class="home-empty"><p>{{ __('home.episodes_empty') }}</p></div>
             @endforelse
